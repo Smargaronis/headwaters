@@ -1,8 +1,23 @@
 {
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
   "crons": [
-    { "path": "/api/cron/flint-monday",  "schedule": "0 8 * * 1" },
-    { "path": "/api/cron/flint-tuesday", "schedule": "0 8 * * 2" },
-    { "path": "/api/cron/fern-thursday", "schedule": "0 8 * * 4" },
-    { "path": "/api/cron/fern-friday",   "schedule": "0 17 * * 5" }
+    {
+      "path": "/api/cron/flint-monday",
+      "schedule": "0 8 * * 1"
+    },
+    {
+      "path": "/api/cron/flint-tuesday",
+      "schedule": "0 8 * * 2"
+    },
+    {
+      "path": "/api/cron/fern-thursday",
+      "schedule": "0 8 * * 4"
+    },
+    {
+      "path": "/api/cron/fern-friday",
+      "schedule": "0 17 * * 5"
+    }
   ]
 }
